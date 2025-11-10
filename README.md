@@ -23,6 +23,8 @@
 
 La base de datos se crea automáticamente en la carpeta `datos/libros.db`.
 
+Autor: Laura Sofia Moreno Suarez, 20242020160.
+
 
 Proyecto para la Guía 14. Incluye dos entidades (Categoria, Libro) con relación 1-N,
 CRUD, transacciones y demostración de concurrencia con threads.
